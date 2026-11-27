@@ -1,150 +1,192 @@
-# ELEVORA — "Rise Beyond Potential."
+# 🚀 ELEVORA — Rise Beyond Potential
 
-> **Elevora turns real work into a verified record that candidates can showcase and recruiters can trust.**  
-> Users follow role roadmaps, pass live skill checks, and ship projects guided by an AI coach. All of it feeds into a living **"Proof Card"** with verified levels and activity.
+### Turning Real Work Into Verified Proof of Skills.
 
----
-
-## 🌟 Key Features
-
-1. **Interactive Living Proof Card (`/u/[username]`)**
-   - Cryptographic SHA-256 verification hash stamp.
-   - Dynamic tiers from **Bronze**, **Silver**, **Gold**, **Platinum**, to **Diamond**.
-   - 3D perspective mouse tilt, live level-up celebration with confetti, and shareable QR code dossier.
-   - Real-time verified skills with code audit evidence and lighthouse/commit statistics.
-
-2. **Node-Based Role Roadmaps (`/roadmap`)**
-   - Visual milestone path (Locked, Unlocked, In-Progress, Completed states).
-   - Live code skill checks inside isolated sandboxes.
-   - Project capstone submission with automated AI pull request architectural review.
-
-3. **Candidate Command Center (`/dashboard`)**
-   - Active streak counter, profile views, and Proof Score radial progress dial.
-   - Integrated 24/7 **AI Architectural Coach chat panel**.
-   - Contribution activity heatmap matrix.
-   - Direct job matches pre-qualified by verified proof tier.
-
-4. **Recruiter Intelligence Engine (`/recruiter`)**
-   - Search engine filtering candidates by verified score, technology stack, and level tier.
-   - One-click shortlist management and interview fast-track invitations.
-   - Zero resume fluff: instant access to raw commits and benchmark traces.
-
-5. **AI Interview Coach & Job Simulation (`/interview`)**
-   - Simulated speech visualizer and audio waveform stream.
-   - Real-time scorecard measuring **Clarity**, **Technical Accuracy**, and **System Depth**.
-   - Day-one production incident response challenges and staff engineer recommendation summaries.
-
-6. **Split-Screen Authentication (`/login` & `/signup`)**
-   - Interactive Proof Card aura preview on right.
-   - One-click demo candidate and demo recruiter credentials.
-   - Candidate vs. Recruiter role switching and Google OAuth integration.
+<p align="center">
+  <a href="https://elevora-zeta.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Elevora-7C5CFF?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/shamshersingh1/Elevora">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-## 🎨 Design System & Visual Identity
+## 💡 About Elevora
 
-- **Aesthetic**: Dark-first with light mode toggle. Deep midnight background (`#0B0B14`), glowing aurora gradient accents (`#7C5CFF` violet to `#22D3EE` cyan to `#E879F9` magenta).
-- **Typography**: Geometric display font (**Sora** / **Space Grotesk**) paired with **Inter** for clean readability.
-- **Glassmorphism**: Backdrop blur (`blur-2xl`), subtle hairline borders (`rgba(124, 92, 255, 0.2)`), and ambient neon shadows.
-- **Tokens File**: [`src/styles/tokens.ts`](src/styles/tokens.ts) holds all colors, proof tiers, typography, and spacing tokens.
+**Elevora** is a skill-verification and career development platform designed to bridge the gap between what candidates claim on their resumes and what they can actually demonstrate.
 
----
+Traditional hiring often relies heavily on resumes, keywords, and self-reported skills. Elevora aims to change this by focusing on practical work, verified technical abilities, and demonstrable projects.
+
+The platform brings candidates and recruiters together through a proof-based approach to hiring.
+
+**Our mission:** Help candidates showcase their actual abilities and help recruiters discover talent based on demonstrated skills rather than just resume claims.
+
+🔗 **Live Demo:** https://elevora-zeta.vercel.app/
+
+## 🎯 The Problem We're Solving
+
+Today's hiring process has several challenges:
+
+- Candidates struggle to demonstrate their actual technical abilities.
+- Recruiters spend significant time reviewing applications.
+- Traditional resumes don't always reflect practical skills.
+- Freshers and career switchers often struggle to prove their potential.
+- There is a gap between theoretical knowledge and real-world engineering skills.
+
+### Our Approach
+
+Elevora focuses on practical assessments, project-based learning, AI-assisted guidance, and shareable skill-verification profiles.
+
+## ✨ Key Features
+
+### 👨‍💻 For Candidates
+
+- **Role-Based Roadmaps:** Follow structured learning paths for different engineering roles.
+- **Live Skill Assessments:** Demonstrate technical knowledge through practical coding challenges.
+- **AI Architectural Coach:** Get guidance on coding, architecture, and project development.
+- **AI Interview Simulation:** Practice technical interviews and improve communication.
+- **Living Proof Cards:** Showcase skills, project achievements, and verification levels.
+- **Project-Based Learning:** Build practical projects to demonstrate real-world capabilities.
+- **Proof-Based Networking:** Connect with other developers based on demonstrated skills.
+
+### 🏢 For Recruiters
+
+- **Verified Talent Discovery:** Explore candidates based on demonstrated competencies.
+- **Skill-Based Filtering:** Discover talent using technical skills and verification levels.
+- **Candidate Proof Cards:** Review candidate profiles and their demonstrated work.
+- **Project Inspection:** Explore project records and technical achievements.
+- **Better Talent Evaluation:** Move beyond traditional resume-based screening.
+
+## 🏅 The Elevora Proof System
+
+Elevora introduces a tier-based system to represent candidate progress and skill verification.
+
+| Tier | Level |
+|---|---|
+| 🥉 Bronze | Starting your journey |
+| 🥈 Silver | Building consistency |
+| 🥇 Gold | Demonstrating strong skills |
+| 💎 Platinum | Advanced competency |
+| 💠 Diamond | Highest achievement tier |
+
+The Proof Card is designed to provide candidates with a shareable representation of their progress and verified achievements.
+
+## ⚙️ How Elevora Works
+
+1. **Choose a Career Roadmap** – Select a role and follow a structured learning path.
+2. **Demonstrate Your Skills** – Complete practical assessments and technical challenges.
+3. **Build Real Projects** – Develop projects and improve through AI-assisted guidance.
+4. **Earn Your Proof Card** – Showcase your achievements through a shareable profile.
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Next.js 14+ (App Router) with TypeScript
-- **Styling**: Tailwind CSS, custom glassmorphism utilities, and dark/light ThemeProvider
-- **Animation**: Framer Motion scroll reveals, 3D tilt, and `canvas-confetti`
-- **Database & ORM**: PostgreSQL-ready schema with SQLite local zero-config default via **Prisma ORM**
-- **AI Engine**: Modular Next.js API routes (`/api/ai/coach`, `/api/ai/interview`) with Google Gemini / OpenAI integration support
+| Technology | Purpose |
+|---|---|
+| Next.js 14 | React framework and application architecture |
+| React 18 | Component-based UI development |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling and responsive UI |
+| Framer Motion | Animations and interactions |
+| Prisma ORM | Database management |
+| Recharts | Data visualization |
+| Lucide React | Icon library |
+| Vercel | Deployment and hosting |
 
----
+## 🎨 Design Philosophy
 
-## 🚀 Quickstart & Setup Guide
+Elevora uses a modern, dark-themed interface designed to communicate technology, trust, and professional growth.
 
-### 1. Install Dependencies
+**Design highlights:**
+- Dark visual foundation.
+- Violet-to-cyan gradient accents.
+- Modern typography and clean layouts.
+- Interactive UI elements and animations.
+- Tier-based visual identity.
+- Dashboard-inspired components.
+
+## 📸 Project Preview
+
+Explore the platform and its interface:
+
+🔗 **[Visit Elevora Live](https://elevora-zeta.vercel.app/)**
+
+## 🚀 Getting Started
+
+Want to explore or run Elevora locally?
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/shamshersingh1/Elevora.git
+```
+
+**2. Navigate to the project**
+
+```bash
+cd Elevora
+```
+
+**3. Install dependencies**
+
 ```bash
 npm install
 ```
 
-### 2. Configure Environment Variables
-Copy `.env.example` to `.env` (already created with local defaults):
+**4. Configure environment variables**
+
+Set up the required environment variables in your `.env` file according to the project's configuration.
+
+**5. Generate Prisma Client**
+
 ```bash
-cp .env.example .env
+npx prisma generate
 ```
 
-Contents of `.env`:
-```env
-# Local SQLite for immediate zero-config run
-DATABASE_URL="file:./dev.db"
+**6. Start the development server**
 
-# Or configure PostgreSQL / Neon / Supabase:
-# DATABASE_URL="postgresql://user:password@localhost:5432/elevora?schema=public"
-
-NEXTAUTH_URL="http://localhost:3000"
-NEXTAUTH_SECRET="elevora-development-super-secret-key-38158"
-
-# Optional LLM API keys for live AI Coach responses
-GEMINI_API_KEY=""
-OPENAI_API_KEY=""
-```
-
-### 3. Initialize & Seed Database
-Sync the Prisma schema and populate the database with realistic candidate dossiers, roadmaps, and jobs:
-```bash
-# Push schema to database
-npx prisma db push
-
-# Seed with rich talent data
-npm run db:seed
-```
-
-### 4. Run Development Server
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open `http://localhost:3000` in your browser.
+
+## 🗺️ Future Roadmap
+
+- [ ] Refine candidate dashboard and user experience.
+- [ ] Expand role-based learning roadmaps.
+- [ ] Develop practical skill verification workflows.
+- [ ] Improve AI-powered coding assistance.
+- [ ] Expand recruiter discovery functionality.
+- [ ] Strengthen Proof Card verification.
+- [ ] Improve accessibility and responsive design.
+- [ ] Continue testing and performance optimization.
+
+## 📌 Project Status
+
+🚧 **Currently in Development**
+
+Elevora is an evolving product concept with a deployed web interface. Features and workflows are being developed and refined.
+
+Some features shown on the website represent the intended platform experience and should not be assumed to be fully operational.
+
+## 👨‍💻 Founder & Developer
+
+**Shamsher Singh**
+
+B.Tech Computer Science (AI) Student | Aspiring Software Developer
+
+Building Elevora with an interest in frontend engineering, AI-powered products, and solving real-world problems through technology.
+
+- GitHub: [@shamshersingh1](https://github.com/shamshersingh1)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/shamshersingh01/)
+- Live Project: [Elevora](https://elevora-zeta.vercel.app/)
 
 ---
 
-## 📂 Project Architecture
-
-```
-├── prisma/
-│   ├── schema.prisma       # Prisma models (User, ProofCard, VerifiedSkill, Roadmap, etc.)
-│   └── seed.js             # Seed script with realistic talent profiles
-├── src/
-│   ├── app/
-│   │   ├── layout.tsx      # Root layout with fonts & ThemeProvider
-│   │   ├── page.tsx        # High-impact Landing Page
-│   │   ├── login/          # Split-screen candidate/recruiter login
-│   │   ├── signup/         # Split-screen signup with live card preview
-│   │   ├── dashboard/      # Candidate Command Center & AI chat
-│   │   ├── roadmap/        # Visual node-based role roadmaps
-│   │   ├── recruiter/      # Talent search & shortlist management
-│   │   ├── interview/      # AI speech & technical simulation
-│   │   ├── u/[username]/   # Public shareable Proof Card dossier
-│   │   └── api/            # API endpoints (AI coach, interview, candidates)
-│   ├── components/
-│   │   ├── layout/         # Navbar, Footer
-│   │   ├── theme/          # ThemeProvider (Dark/Light toggle)
-│   │   └── ui/             # Button, GlassCard, ProofCard, ProgressRing, RoadmapNode
-│   ├── lib/
-│   │   ├── prisma.ts       # Prisma Client singleton
-│   │   ├── mockData.ts     # Realistic talent records & fallback data
-│   │   └── utils.ts        # Helper functions & hash truncation
-│   └── styles/
-│       ├── globals.css     # Glassmorphism, aurora glows, scrollbars
-│       └── tokens.ts       # Design system tokens (colors, tiers, typography)
-```
-
----
-
-## ⚡ Deployment
-
-### Deploy to Vercel + Neon / Supabase:
-1. Create a PostgreSQL database on [Neon](https://neon.tech) or [Supabase](https://supabase.com).
-2. Set `DATABASE_URL` in your Vercel Project Settings to your Postgres connection string.
-3. Update `datasource db` in `prisma/schema.prisma` provider to `"postgresql"`.
-4. Deploy with `git push origin main`.
+<p align="center">
+  <b>Elevora — Rise Beyond Potential.</b>
+  <br/>
+  Building a future where skills speak louder than resumes.
+</p>
